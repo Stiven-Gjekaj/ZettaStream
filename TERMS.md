@@ -11,7 +11,7 @@ you do not accept them, do not use the Software.
 
 ## 1. Licence
 
-The Software is licensed under the CC BY-NC 4.0 licence, in the [LICENSE](LICENSE) file.
+The Software is licensed under the GPL-3.0-or-later licence, in the [LICENSE](LICENSE) file.
 That licence is the authoritative statement of your rights to use, copy,
 change, and distribute the Software. If anything here disagrees with the
 LICENSE file, the LICENSE file governs.
@@ -85,7 +85,7 @@ code.
 ## 9. Contributions
 
 When you contribute to the Software, you agree that your contribution carries
-the same CC BY-NC 4.0 licence as the rest of the project. See
+the same GPL-3.0-or-later licence as the rest of the project. See
 [CONTRIBUTING.md](CONTRIBUTING.md). A contribution that adds a source, or a
 link to a source, is refused.
 
