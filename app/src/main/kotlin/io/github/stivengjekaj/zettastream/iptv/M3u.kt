@@ -111,7 +111,11 @@ object M3u {
         if (index < 0) return line to emptyMap()
         val headers = line.substring(index + 1).split('&').mapNotNull { pair ->
             val key = pair.substringBefore('=', "").trim()
-            if (key.isEmpty()) null else key to java.net.URLDecoder.decode(pair.substringAfter('='), "UTF-8")
+            if (key.isEmpty()) null else {
+                val value = pair.substringAfter('=')
+                // A bad escape, such as "100% TV", stays as it is. It does not stop the playlist.
+                key to runCatching { java.net.URLDecoder.decode(value, "UTF-8") }.getOrDefault(value)
+            }
         }.toMap()
         return line.substring(0, index) to headers
     }

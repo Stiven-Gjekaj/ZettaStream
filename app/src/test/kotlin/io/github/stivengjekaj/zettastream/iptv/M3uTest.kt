@@ -50,6 +50,26 @@ class M3uTest {
     }
 
     @Test
+    fun aPercentSignInAHeaderDoesNotStopThePlaylist() {
+        val playlist = M3u.parse(
+            """
+            #EXTM3U
+            #EXTINF:-1,One
+            https://s.test/1.m3u8
+            #EXTINF:-1,Two
+            https://s.test/2.m3u8|User-Agent=100% TV&Referer=https://r.test/
+            #EXTINF:-1,Three
+            https://s.test/3.m3u8
+            """.trimIndent(),
+        )
+        assertEquals(listOf("One", "Two", "Three"), playlist.channels.map { it.name })
+        assertEquals(
+            mapOf("User-Agent" to "100% TV", "Referer" to "https://r.test/"),
+            playlist.channels[1].headers,
+        )
+    }
+
+    @Test
     fun theHeadersOfOneChannelDoNotGoToTheNext() {
         val playlist = M3u.parse("#EXTM3U\n#EXTINF:-1,A\n#EXTVLCOPT:http-user-agent=X\nhttps://a\n#EXTINF:-1,B\nhttps://b")
         assertEquals(emptyMap<String, String>(), playlist.channels[1].headers)
