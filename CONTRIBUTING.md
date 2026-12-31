@@ -9,8 +9,7 @@ that plays streams from the sources that each user adds. Reports of a fault,
 corrections to the documents, and new code are all welcome.
 
 Read the [rules of the organization](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md)
-first: open one pull request at a time, run your change yourself, and know each
-line of it.
+before you open a pull request.
 
 ## What this project is, and what it is not
 
