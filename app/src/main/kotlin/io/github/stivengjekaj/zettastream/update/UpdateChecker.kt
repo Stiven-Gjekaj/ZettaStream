@@ -23,8 +23,8 @@ class UpdateChecker(private val http: OkHttpClient) {
     }
 
     companion object {
-        const val LATEST_API = "https://api.github.com/repos/Stiven-Gjekaj/ZettaStream/releases/latest"
-        const val DOWNLOAD_URL = "https://github.com/Stiven-Gjekaj/ZettaStream/releases/latest/download/ZettaStream.apk"
+        const val LATEST_API = "https://api.github.com/repos/ZeroWarnings/ZettaStream/releases/latest"
+        const val DOWNLOAD_URL = "https://github.com/ZeroWarnings/ZettaStream/releases/latest/download/ZettaStream.apk"
 
         /** The AFTVnews short code that opens [DOWNLOAD_URL] in the Downloader app. */
         const val DOWNLOADER_CODE = "8764108"

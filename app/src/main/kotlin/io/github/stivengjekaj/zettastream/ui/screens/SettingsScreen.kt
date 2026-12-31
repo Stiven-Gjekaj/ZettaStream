@@ -188,7 +188,7 @@ fun SettingsScreen(app: AppState) {
         item {
             Text(
                 "ZettaStream ${BuildConfig.VERSION_NAME}. It contains no content and no sources. " +
-                    "You add your own sources, and you are responsible for them.\nhttps://github.com/Stiven-Gjekaj/ZettaStream",
+                    "You add your own sources, and you are responsible for them.\nhttps://github.com/ZeroWarnings/ZettaStream",
                 color = TextSecondary, fontSize = 13.sp,
                 modifier = Modifier.padding(horizontal = Sizes.gutter(tv), vertical = 16.dp),
             )
