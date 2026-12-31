@@ -73,7 +73,7 @@ Report the name and the code of a button that shows but does the wrong thing.
 ## Ask a question or report a fault
 
 - Look through the
-  [issues](https://github.com/Stiven-Gjekaj/ZettaStream/issues) first.
+  [issues](https://github.com/ZeroWarnings/ZettaStream/issues) first.
 - Open a bug report for a fault, or a feature request for something new.
 
 Say which version you use, on which device and Android version, what you did,

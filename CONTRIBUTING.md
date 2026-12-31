@@ -37,7 +37,7 @@ You need JDK 21 and the Android SDK. On macOS:
 
 Then:
 
-    git clone https://github.com/Stiven-Gjekaj/ZettaStream
+    git clone https://github.com/ZeroWarnings/ZettaStream
     cd ZettaStream
     ./gradlew testDebugUnitTest assembleDebug
 

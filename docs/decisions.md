@@ -28,7 +28,7 @@ Add a new choice at the end. Do not remove an old choice. Mark it as replaced.
 - The TV interface uses D-pad focus navigation and a leanback launcher entry.
 - The APK uses native HTTP. This prevents CORS faults on the TV.
 
-## 2026-10-08: Distribution
+## 2026-10-08: Distribution (moved on 2026-12-31, see "The ZeroWarnings organization")
 
 - The repository is public: `Stiven-Gjekaj/ZettaStream`.
 - Each APK goes to GitHub Releases.
@@ -804,3 +804,13 @@ Add a new choice at the end. Do not remove an old choice. Mark it as replaced.
   without Lite mode, and 3 with it. During a D-pad route through Home, the
   difference was smaller than the noise of the emulator, which draws in
   software. The real effect needs the TV.
+
+## 2026-12-31: The ZeroWarnings organization
+
+- The repository is `ZeroWarnings/ZettaStream`. The stable URL is
+  `https://github.com/ZeroWarnings/ZettaStream/releases/latest/download/ZettaStream.apk`.
+- GitHub redirects the old address. Installed apps and the Downloader codes
+  use this redirect. Do not make a repository with the old name on the
+  account `Stiven-Gjekaj`, because that stops the redirect.
+- The application id and the signing key do not change.
+- Reason: the owner puts the public projects together in one organization.

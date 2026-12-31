@@ -7,19 +7,19 @@
 _Plays your Stremio addons and IPTV playlists, made for a remote control_
 
 <p align="center">
-  <a href="https://github.com/Stiven-Gjekaj/ZettaStream/releases"><img src="https://img.shields.io/github/downloads/Stiven-Gjekaj/ZettaStream/total?style=for-the-badge&label=downloads&labelColor=000000&color=ffffff&logo=github&logoColor=white" alt="Downloads"/></a>
+  <a href="https://github.com/ZeroWarnings/ZettaStream/releases"><img src="https://img.shields.io/github/downloads/ZeroWarnings/ZettaStream/total?style=for-the-badge&label=downloads&labelColor=000000&color=ffffff&logo=github&logoColor=white" alt="Downloads"/></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0 or newer"/>
   <img src="https://img.shields.io/badge/Android_TV-ready-000000?style=for-the-badge&logo=androidtv&logoColor=white" alt="Ready for Android TV"/>
   <img src="https://img.shields.io/badge/Kotlin-Compose-000000?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin and Jetpack Compose"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Stiven-Gjekaj/ZettaStream/releases/latest"><img src="https://img.shields.io/github/v/release/Stiven-Gjekaj/ZettaStream?style=for-the-badge&color=ffffff&labelColor=000000&label=Download" alt="Download the newest release"/></a>
+  <a href="https://github.com/ZeroWarnings/ZettaStream/releases/latest"><img src="https://img.shields.io/github/v/release/ZeroWarnings/ZettaStream?style=for-the-badge&color=ffffff&labelColor=000000&label=Download" alt="Download the newest release"/></a>
   <a href="https://ko-fi.com/stivengjekaj"><img src="https://img.shields.io/badge/Ko--fi-Support_this_project-000000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support this project on Ko-fi"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Stiven-Gjekaj/ZettaStream/actions/workflows/ci.yml"><img src="https://github.com/Stiven-Gjekaj/ZettaStream/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://github.com/ZeroWarnings/ZettaStream/actions/workflows/ci.yml"><img src="https://github.com/ZeroWarnings/ZettaStream/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
   <img src="https://img.shields.io/badge/license-GPL--3.0-black?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
@@ -158,13 +158,14 @@ ZettaStream is not in the Play Store. Install it with the free
 2. In the settings of the TV, permit Downloader to install unknown apps.
 3. Open Downloader, and enter the code **`8764108`**.
 4. Downloader shows the real URL for a moment. Make sure that it is
-   `github.com/Stiven-Gjekaj/ZettaStream`.
+   `github.com/Stiven-Gjekaj/ZettaStream`. This is the old address of the
+   project. GitHub sends it to `github.com/ZeroWarnings/ZettaStream`.
 5. Install the APK, then open ZettaStream from the list of apps.
 
-The code opens this URL, which you can also type:
+The code gives the same file as this URL, which you can also type:
 
 ```
-https://github.com/Stiven-Gjekaj/ZettaStream/releases/latest/download/ZettaStream.apk
+https://github.com/ZeroWarnings/ZettaStream/releases/latest/download/ZettaStream.apk
 ```
 
 The code always gives the newest release. To update, enter the same code
@@ -192,7 +193,7 @@ shows the memory and the chip of the TV.
 
 ## Install on a phone
 
-Open the [newest release](https://github.com/Stiven-Gjekaj/ZettaStream/releases/latest)
+Open the [newest release](https://github.com/ZeroWarnings/ZettaStream/releases/latest)
 on the phone, download `ZettaStream.apk`, and open it. Android asks you to
 permit the browser to install apps.
 
@@ -344,7 +345,7 @@ docs/         how the parts fit together, and why
 You need JDK 21 and the Android SDK.
 
 ```
-git clone https://github.com/Stiven-Gjekaj/ZettaStream
+git clone https://github.com/ZeroWarnings/ZettaStream
 cd ZettaStream
 ./gradlew assembleDebug
 ```
