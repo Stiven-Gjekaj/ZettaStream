@@ -8,6 +8,10 @@ Thank you for your interest. ZettaStream is an Android app for TVs and phones
 that plays streams from the sources that each user adds. Reports of a fault,
 corrections to the documents, and new code are all welcome.
 
+Read the [rules of the organization](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md)
+first: open one pull request at a time, run your change yourself, and know each
+line of it.
+
 ## What this project is, and what it is not
 
 ZettaStream is a player and nothing more. It speaks the Stremio addon protocol
